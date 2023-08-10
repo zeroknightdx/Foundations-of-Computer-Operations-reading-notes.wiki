@@ -1,6 +1,6 @@
 What are three key factors that contribute to psychologically safe teams?
 
-* 
+*  free enough, sometimes, to share the things that scare us without fear of recriminations
 
 Evaluate, with details, a previous professional setting (or team) you were in with regards to psychological safety.
 
