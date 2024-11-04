@@ -1,1 +1,1 @@
-Welcome to the ops_201_reading_nots wiki!
+Welcome to the ops Foundations of Computer Operations reading nots wiki!
